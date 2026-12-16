@@ -1,6 +1,6 @@
 {
   "name": "hover-editor-zh",
-  "version": "0.11.30-zh.2",
+  "version": "0.11.31-zh.1",
   "description": "将页面预览悬浮窗转换为可编辑的浮动标签页（汉化版）",
   "main": "main.js",
   "packageManager": "pnpm@7.33.6",
@@ -11,7 +11,7 @@
     "eslint": "eslint . --ext .ts,.tsx --fix"
   },
   "keywords": [],
-  "author": "",
+  "author": "coolmochi",
   "license": "MIT",
   "devDependencies": {
     "@codemirror/view": "^6.0.0",
